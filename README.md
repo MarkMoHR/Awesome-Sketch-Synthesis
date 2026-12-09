@@ -18,9 +18,8 @@ A collection of papers about Sketch Synthesis (Generation). Mainly focus on stro
   - [3) Text-to-sketch](#3-text-to-sketch)
   - [4) 3D shape-to-sketch](#4-3d-shape-to-sketch)
 - [3. Vectorization and Cleanup](#3-vectorization-and-cleanup)
-- [4. Vector Graphics Generation (2D)](#4-vector-graphics-generation-2d)
-- [5. Vector Graphics Generation (3D)](#5-vector-graphics-generation-3d)
-- [6. Vector Graphics Generation (4D)](#6-vector-graphics-generation-4d)
+- [4. Vector Graphics Generation (3D)](#4-vector-graphics-generation-3d)
+- [5. Vector Graphics Generation (4D)](#5-vector-graphics-generation-4d)
 
 ---
 
@@ -1003,76 +1002,54 @@ Here `Vector strokes` means having *svg* data. `With photos` means having the ph
 
 ### 4) Color image vectorization
 
-- Clipart
 
 | Paper | Source | Code/Project Link |
 | --- | --- | --- |
 | [Depixelizing pixel art](https://dl.acm.org/doi/abs/10.1145/1964921.1964994) | SIGGRAPH 2011 |  |
+| [Unsupervised Image to Sequence Translation with Canvas-Drawer Networks](https://arxiv.org/abs/1809.08340) | arxiv 1809 |  |
+| [Learning to Sketch with Deep Q Networks and Demonstrated Strokes](https://arxiv.org/abs/1810.05977) | arxiv 1810 |  |
 | [Perception-Driven Semi-Structured Boundary Vectorization](http://www.cs.ubc.ca/labs/imager/tr/2018/PerceptionDrivenVectorization/perception-driven-vectorization.pdf) | SIGGRAPH 2018 | [[Webpage]](http://www.cs.ubc.ca/labs/imager/tr/2018/PerceptionDrivenVectorization/) |
-| [PolyFit: Perception-aligned Vectorization of Raster Clip-art via Intermediate Polygonal Fitting](http://www.cs.ubc.ca/labs/imager/tr/2020/ClipArtVectorization/paper.pdf) | SIGGRAPH 2020 | [[Webpage]](http://www.cs.ubc.ca/labs/imager/tr/2020/ClipArtVectorization/) [[Code]](https://github.com/dedoardo/polyfit) |
-| [ClipGen: A Deep Generative Model for Clipart Vectorization and Synthesis](https://ieeexplore.ieee.org/abstract/document/9444657) | TVCG 2021 |  |
-| [Image vectorization and editing via linear gradient layer decomposition](https://cragl.cs.gmu.edu/gradientlayers/Image%20vectorization%20and%20editing%20via%20linear%20gradient%20layer%20decomposition%20(Zheng-Jun%20Du,%20Liang-Fu%20Kang,%20Jianchao%20Tan,%20Yotam%20Gingold,%20Kun%20Xu%202023%20SIGGRAPH)%20small.pdf) | SIGGRAPH 2023 |  |
-| [LayerPeeler: Autoregressive Peeling for Layer-wise Image Vectorization](https://arxiv.org/abs/2505.23740) | SIGGRAPH Asia 2025 | [[webpage]](https://layerpeeler.github.io/) |
-| [VectorArk: Learning Practical Image Vectorization with Rounded Polygon Representation](https://arxiv.org/abs/2605.24398) | CVPR 2026 | [[webpage]](https://vectorark.github.io/) |
-| [VFIG: Vectorizing Complex Figures in SVG with Vision-Language Models](https://arxiv.org/abs/2603.24575) | arxiv 26.03 |  |
-| [Underdraw: Curve-Space Completion for Amodal Image Vectorization](https://arxiv.org/abs/2611.36075) | arxiv 26.11 |  |
-
-- Photograph
-
-| Paper | Source | Code/Project Link |
-| --- | --- | --- |
-| [TCB-Spline-Based Image Vectorization](https://dl.acm.org/doi/10.1145/3513132) | TOG 2022 |  |
-| [Image Vectorization via Gradient Reconstruction](https://onlinelibrary.wiley.com/doi/full/10.1111/cgf.70055) | EG 2025 |  |
-
-
-## 4. Vector Graphics Generation (2D)
-
-Here we focus on learning-based vector graphics generation **without** depending on vector training data, and traditional vectorization algorithms.
-
-
-- Learning with external black-box (non-differentiable) rendering simulator
-
-| Paper | Source | Code/Project Link |
-| --- | --- | --- |
 | [Synthesizing Programs for Images using Reinforced Adversarial Learning](http://proceedings.mlr.press/v80/ganin18a/ganin18a.pdf) | ICML 2018 | [[Code]](https://github.com/deepmind/spiral) |
+| [Neural Painters: A learned differentiable constraint for generating brushstroke paintings](https://arxiv.org/abs/1904.08410) | arxiv 1904 | [[Code]](https://github.com/reiinakano/neural-painters-pytorch) |
 | [Unsupervised Doodling and Painting with Improved SPIRAL](https://arxiv.org/abs/1910.01007) | arxiv 1910 | [[Project]](https://learning-to-paint.github.io/) |
-
-- Learning with built-in differentiable rendering module
-
-| Paper | Source | Code/Project Link |
-| --- | --- | --- |
-| [Vector Scaffolding: Inter-Scale Orchestration for Differentiable Image Vectorization](https://arxiv.org/abs/2605.11913) | arxiv 26.05 |  |
-| [AmodalSVG: Amodal Image Vectorization via Semantic Layer Peeling](https://arxiv.org/abs/2604.10940) | arxiv 26.04 |  |
-| [Look, Compare and Draw: Differential Query Transformer for Automatic Oil Painting](https://www.zdzheng.xyz/files/TVCG_Stroke_lingyu.pdf) | TVCG 2026 | [[code]](https://github.com/lingyuliu/DQ_Transformer) [[website]](https://differential-query-painter.github.io/DQ-painter/) |
-| [Clair Obscur: an Illumination-Aware Method for Real-World Image Vectorization](https://arxiv.org/abs/2511.20034) | CVPR 2026 | [[code]](https://github.com/decade-de/COVec) |
-| [Neural Image Abstraction Using Long Smoothing B-Splines](https://arxiv.org/abs/2511.05360) | SIGGRAPH Asia 2025 |  |
-| [Layered Image Vectorization via Semantic Simplification](https://arxiv.org/abs/2406.05404) | CVPR 2025 | [[webpage]](https://szuviz.github.io/layered_vectorization/) [[code]](https://github.com/SZUVIZ/layered_vectorization/) |
-| [Inverse Painting: Reconstructing The Painting Process](https://dl.acm.org/doi/full/10.1145/3680528.3687574) | SIGGRAPH Asia 2024 | [[code]](https://github.com/ArmastusChen/inverse_painting) |
-| [ProcessPainter: Learning to draw from sequence data](https://arxiv.org/abs/2406.06062) | SIGGRAPH Asia 2024 | [[code]](https://github.com/nicolaus-huang/ProcessPainter) |
-| [Segmentation-guided Layer-wise Image Vectorization with Gradient Fills](https://arxiv.org/abs/2408.15741) | ECCV 2024 | |
-| [Towards High-fidelity Artistic Image Vectorization via Texture-Encapsulated Shape Parameterization](https://openaccess.thecvf.com/content/CVPR2024/papers/Chen_Towards_High-fidelity_Artistic_Image_Vectorization_via_Texture-Encapsulated_Shape_Parameterization_CVPR_2024_paper.pdf) | CVPR 2024 |  |
-| [SuperSVG: Superpixel-based Scalable Vector Graphics Synthesis](https://openaccess.thecvf.com/content/CVPR2024/papers/Hu_SuperSVG_Superpixel-based_Scalable_Vector_Graphics_Synthesis_CVPR_2024_paper.pdf) | CVPR 2024 | [[code]](https://github.com/sjtuplayer/SuperSVG) |
-| [Vector Graphics Generation via Mutually Impulsed Dual-domain Diffusion](https://openaccess.thecvf.com/content/CVPR2024/papers/Zhao_Vector_Graphics_Generation_via_Mutually_Impulsed_Dual-domain_Diffusion_CVPR_2024_paper.pdf) | CVPR 2024 |  |
-| [Optimize and Reduce: A Top-Down Approach for Image Vectorization](https://arxiv.org/abs/2312.11334) | AAAI 2024 | [[code]](https://github.com/ajevnisek/optimize-and-reduce) |
-| [Segmentation-Based Parametric Painting](https://arxiv.org/abs/2311.14271) | arxiv 23.11 | [[code]](https://github.com/manuelladron/semantic_based_painting) [[project]](https://manuelladron.github.io/semantic_based_painting/) |
-| [Editable Image Geometric Abstraction via Neural Primitive Assembly](https://openaccess.thecvf.com/content/ICCV2023/papers/Chen_Editable_Image_Geometric_Abstraction_via_Neural_Primitive_Assembly_ICCV_2023_paper.pdf) | ICCV 2023 |  |
-| [Stroke-based Neural Painting and Stylization with Dynamically Predicted Painting Region](https://arxiv.org/abs/2309.03504) | ACM MM 2023 | [[code]](https://github.com/sjtuplayer/Compositional_Neural_Painter) |
-| [Intelli-Paint: Towards Developing More Human-Intelligible Painting Agents](https://arxiv.org/abs/2112.08930) | ECCV 2022 | [[project]](https://1jsingh.github.io/intelli-paint) |
-| [Towards Layer-wise Image Vectorization](https://ma-xu.github.io/LIVE/index_files/CVPR22_LIVE_main.pdf) | CVPR 2022 | [[code]](https://github.com/ma-xu/LIVE) [[project]](https://ma-xu.github.io/LIVE/) |
-| [Paint Transformer: Feed Forward Neural Painting with Stroke Prediction](https://arxiv.org/abs/2108.03798) | ICCV 2021 | [[code]](https://github.com/Huage001/PaintTransformer) |
-| [Combining Semantic Guidance and Deep Reinforcement Learning For Generating Human Level Paintings](https://openaccess.thecvf.com/content/CVPR2021/papers/Singh_Combining_Semantic_Guidance_and_Deep_Reinforcement_Learning_for_Generating_Human_CVPR_2021_paper.pdf) | CVPR 2021 | [[code]](https://github.com/1jsingh/semantic-guidance) |
+| [Strokenet: A neural painting environment](https://openreview.net/forum?id=HJxwDiActX) | ICLR 2019 | [[Code]](https://github.com/vexilligera/strokenet) |
+| [Learning to Paint With Model-based Deep Reinforcement Learning](http://openaccess.thecvf.com/content_ICCV_2019/papers/Huang_Learning_to_Paint_With_Model-Based_Deep_Reinforcement_Learning_ICCV_2019_paper.pdf) | ICCV 2019 | [[code]](https://github.com/megvii-research/ICCV2019-LearningToPaint) |
+| [Painting Many Pasts: Synthesizing Time Lapse Videos of Paintings](https://openaccess.thecvf.com/content_CVPR_2020/papers/Zhao_Painting_Many_Pasts_Synthesizing_Time_Lapse_Videos_of_Paintings_CVPR_2020_paper.pdf) | CVPR 2020 | [[Code]](https://github.com/xamyzhao/timecraft) [[project]](https://xamyzhao.github.io/timecraft/) |
+| [PolyFit: Perception-aligned Vectorization of Raster Clip-art via Intermediate Polygonal Fitting](http://www.cs.ubc.ca/labs/imager/tr/2020/ClipArtVectorization/paper.pdf) | SIGGRAPH 2020 | [[Webpage]](http://www.cs.ubc.ca/labs/imager/tr/2020/ClipArtVectorization/) [[Code]](https://github.com/dedoardo/polyfit) |
 | [Rethinking Style Transfer: From Pixels to Parameterized Brushstrokes](https://arxiv.org/abs/2103.17185) | CVPR 2021 | [[code]](https://github.com/CompVis/brushstroke-parameterized-style-transfer) |
 | [Im2Vec: Synthesizing Vector Graphics without Vector Supervision](https://arxiv.org/abs/2102.02798) | CVPR 2021 | [[Project]](http://geometry.cs.ucl.ac.uk/projects/2021/im2vec/) [[code]](https://github.com/preddy5/Im2Vec) |
 | [Stylized Neural Painting](https://arxiv.org/abs/2011.08114) | CVPR 2021 | [[Code]](https://github.com/jiupinjia/stylized-neural-painting) [[project]](https://jiupinjia.github.io/neuralpainter/) |
-| [Painting Many Pasts: Synthesizing Time Lapse Videos of Paintings](https://openaccess.thecvf.com/content_CVPR_2020/papers/Zhao_Painting_Many_Pasts_Synthesizing_Time_Lapse_Videos_of_Paintings_CVPR_2020_paper.pdf) | CVPR 2020 | [[Code]](https://github.com/xamyzhao/timecraft) [[project]](https://xamyzhao.github.io/timecraft/) |
-| [Learning to Paint With Model-based Deep Reinforcement Learning](http://openaccess.thecvf.com/content_ICCV_2019/papers/Huang_Learning_to_Paint_With_Model-Based_Deep_Reinforcement_Learning_ICCV_2019_paper.pdf) | ICCV 2019 | [[code]](https://github.com/megvii-research/ICCV2019-LearningToPaint) |
-| [Strokenet: A neural painting environment](https://openreview.net/forum?id=HJxwDiActX) | ICLR 2019 | [[Code]](https://github.com/vexilligera/strokenet) |
-| [Neural Painters: A learned differentiable constraint for generating brushstroke paintings](https://arxiv.org/abs/1904.08410) | arxiv 1904 | [[Code]](https://github.com/reiinakano/neural-painters-pytorch) |
-| [Learning to Sketch with Deep Q Networks and Demonstrated Strokes](https://arxiv.org/abs/1810.05977) | arxiv 1810 |  |
-| [Unsupervised Image to Sequence Translation with Canvas-Drawer Networks](https://arxiv.org/abs/1809.08340) | arxiv 1809 |  |
+| [Paint Transformer: Feed Forward Neural Painting with Stroke Prediction](https://arxiv.org/abs/2108.03798) | ICCV 2021 | [[code]](https://github.com/Huage001/PaintTransformer) |
+| [Combining Semantic Guidance and Deep Reinforcement Learning For Generating Human Level Paintings](https://openaccess.thecvf.com/content/CVPR2021/papers/Singh_Combining_Semantic_Guidance_and_Deep_Reinforcement_Learning_for_Generating_Human_CVPR_2021_paper.pdf) | CVPR 2021 | [[code]](https://github.com/1jsingh/semantic-guidance) |
+| [ClipGen: A Deep Generative Model for Clipart Vectorization and Synthesis](https://ieeexplore.ieee.org/abstract/document/9444657) | TVCG 2021 |  |
+| [Intelli-Paint: Towards Developing More Human-Intelligible Painting Agents](https://arxiv.org/abs/2112.08930) | ECCV 2022 | [[project]](https://1jsingh.github.io/intelli-paint) |
+| [Towards Layer-wise Image Vectorization](https://ma-xu.github.io/LIVE/index_files/CVPR22_LIVE_main.pdf) | CVPR 2022 | [[code]](https://github.com/ma-xu/LIVE) [[project]](https://ma-xu.github.io/LIVE/) |
+| [TCB-Spline-Based Image Vectorization](https://dl.acm.org/doi/10.1145/3513132) | TOG 2022 |  |
+| [Segmentation-Based Parametric Painting](https://arxiv.org/abs/2311.14271) | arxiv 23.11 | [[code]](https://github.com/manuelladron/semantic_based_painting) [[project]](https://manuelladron.github.io/semantic_based_painting/) |
+| [Editable Image Geometric Abstraction via Neural Primitive Assembly](https://openaccess.thecvf.com/content/ICCV2023/papers/Chen_Editable_Image_Geometric_Abstraction_via_Neural_Primitive_Assembly_ICCV_2023_paper.pdf) | ICCV 2023 |  |
+| [Stroke-based Neural Painting and Stylization with Dynamically Predicted Painting Region](https://arxiv.org/abs/2309.03504) | ACM MM 2023 | [[code]](https://github.com/sjtuplayer/Compositional_Neural_Painter) |
+| [Image vectorization and editing via linear gradient layer decomposition](https://cragl.cs.gmu.edu/gradientlayers/Image%20vectorization%20and%20editing%20via%20linear%20gradient%20layer%20decomposition%20(Zheng-Jun%20Du,%20Liang-Fu%20Kang,%20Jianchao%20Tan,%20Yotam%20Gingold,%20Kun%20Xu%202023%20SIGGRAPH)%20small.pdf) | SIGGRAPH 2023 |  |
+| [ProcessPainter: Learning to draw from sequence data](https://arxiv.org/abs/2406.06062) | SIGGRAPH Asia 2024 | [[code]](https://github.com/nicolaus-huang/ProcessPainter) |
+| [Inverse Painting: Reconstructing The Painting Process](https://dl.acm.org/doi/full/10.1145/3680528.3687574) | SIGGRAPH Asia 2024 | [[code]](https://github.com/ArmastusChen/inverse_painting) |
+| [SuperSVG: Superpixel-based Scalable Vector Graphics Synthesis](https://openaccess.thecvf.com/content/CVPR2024/papers/Hu_SuperSVG_Superpixel-based_Scalable_Vector_Graphics_Synthesis_CVPR_2024_paper.pdf) | CVPR 2024 | [[code]](https://github.com/sjtuplayer/SuperSVG) |
+| [Vector Graphics Generation via Mutually Impulsed Dual-domain Diffusion](https://openaccess.thecvf.com/content/CVPR2024/papers/Zhao_Vector_Graphics_Generation_via_Mutually_Impulsed_Dual-domain_Diffusion_CVPR_2024_paper.pdf) | CVPR 2024 |  |
+| [Towards High-fidelity Artistic Image Vectorization via Texture-Encapsulated Shape Parameterization](https://openaccess.thecvf.com/content/CVPR2024/papers/Chen_Towards_High-fidelity_Artistic_Image_Vectorization_via_Texture-Encapsulated_Shape_Parameterization_CVPR_2024_paper.pdf) | CVPR 2024 |  |
+| [Segmentation-guided Layer-wise Image Vectorization with Gradient Fills](https://arxiv.org/abs/2408.15741) | ECCV 2024 | |
+| [Optimize and Reduce: A Top-Down Approach for Image Vectorization](https://arxiv.org/abs/2312.11334) | AAAI 2024 | [[code]](https://github.com/ajevnisek/optimize-and-reduce) |
+| [Layered Image Vectorization via Semantic Simplification](https://arxiv.org/abs/2406.05404) | CVPR 2025 | [[webpage]](https://szuviz.github.io/layered_vectorization/) [[code]](https://github.com/SZUVIZ/layered_vectorization/) |
+| [Image Vectorization via Gradient Reconstruction](https://onlinelibrary.wiley.com/doi/full/10.1111/cgf.70055) | EG 2025 |  |
+| [LayerPeeler: Autoregressive Peeling for Layer-wise Image Vectorization](https://arxiv.org/abs/2505.23740) | SIGGRAPH Asia 2025 | [[webpage]](https://layerpeeler.github.io/) |
+| [VectorArk: Learning Practical Image Vectorization with Rounded Polygon Representation](https://arxiv.org/abs/2605.24398) | CVPR 2026 | [[webpage]](https://vectorark.github.io/) |
+| [Clair Obscur: an Illumination-Aware Method for Real-World Image Vectorization](https://arxiv.org/abs/2511.20034) | CVPR 2026 | [[code]](https://github.com/decade-de/COVec) |
+| [Look, Compare and Draw: Differential Query Transformer for Automatic Oil Painting](https://www.zdzheng.xyz/files/TVCG_Stroke_lingyu.pdf) | TVCG 2026 | [[code]](https://github.com/lingyuliu/DQ_Transformer) [[website]](https://differential-query-painter.github.io/DQ-painter/) |
+| [Vector Scaffolding: Inter-Scale Orchestration for Differentiable Image Vectorization](https://arxiv.org/abs/2605.11913) | ECCV 2026 |  |
+| [VFIG: Vectorizing Complex Figures in SVG with Vision-Language Models](https://arxiv.org/abs/2603.24575) | arxiv 26.03 |  |
+| [AmodalSVG: Amodal Image Vectorization via Semantic Layer Peeling](https://arxiv.org/abs/2604.10940) | arxiv 26.04 |  |
+| [Underdraw: Curve-Space Completion for Amodal Image Vectorization](https://arxiv.org/abs/2611.36075) | arxiv 26.11 |  |
 
 
-## 5. Vector Graphics Generation (3D)
+
+## 4. Vector Graphics Generation (3D)
 
 - Sketch
 
@@ -1110,7 +1087,7 @@ Here we focus on learning-based vector graphics generation **without** depending
 | [Optimizing 4D Wires for Sparse 3D Abstraction](https://arxiv.org/abs/2605.11977) | arxiv 26.05 |  |
 
 
-## 6. Vector Graphics Generation (4D)
+## 5. Vector Graphics Generation (4D)
 
 | Paper | Source | Code/Project Link |
 | --- | --- | --- |
