@@ -919,6 +919,11 @@ Here `Vector strokes` means having *svg* data. `With photos` means having the ph
 | **Sketch** | [Teaching an Agent to Sketch One Part at a Time](https://arxiv.org/abs/2603.19500) | ECCV 2026 | [[code]](https://github.com/duxiaodan/teaching-an-agent-to-sketch-one-part-at-a-time) [[webpage]](https://xiaodan.io/teaching-an-agent-to-sketch) |
 | **Sketch** | [Stroke of Surprise: Progressive Semantic Illusions in Vector Sketching](https://dl.acm.org/doi/full/10.1145/3799902.3811150) | SIGGRAPH 2026 | [[code]](https://github.com/stroke-of-surprise/Stroke-Of-Surprise) [[webpage]](https://stroke-of-surprise.github.io/) |
 
+#### 3d) Others
+
+| Type | Paper | Source | Code/Project Link |
+| --- | --- | --- | --- |
+| **Sketch** | [FoldSketch: Drawings That Unfold When Folded](https://arxiv.org/abs/2611.40159) | arxiv 26.11 | [[webpage]](https://chaitron.github.io/FoldSketch-project/) |
 
 ### 4) 3D shape-to-sketch
 
