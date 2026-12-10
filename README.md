@@ -905,6 +905,7 @@ Here `Vector strokes` means having *svg* data. `With photos` means having the ph
 | **SVG** | [Reliable Reasoning in SVG-LLMs via Multi-Task Multi-Reward Reinforcement Learning](https://arxiv.org/abs/2603.16189) | ECCV 2026 | [[code]](https://github.com/hmwang2002/CTRL-S) | :white_check_mark: |
 | **SVG** | [RULER: Instance-aware Rubric Rewards for SVG Generation](https://arxiv.org/abs/2609.25270) | arxiv 26.09 | [[webpage]](https://hangyuran.github.io/RULER/) | × |
 | **SVG** | [Fetch, Frame, and Focus: Retrieval-Augmented Panoramic-Spotlight Memory for Scalable Vector Graphics Generation](https://dl.acm.org/doi/abs/10.1145/3767308.3836103) | MM 2026 |  | × |
+| **SVG** | [StructSVG: Tree-Graph Guided Multi-Agent Text-to-SVG Generation](https://dl.acm.org/doi/10.1145/3829340.3842365) | SIGGRAPH Asia 2026 | [[code]](https://github.com/sealost/StructSVG) | × |
 
 #### 3c) Sequential/Progressive vector image generation
 
